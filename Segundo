@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    margin-bottom: 100px;
+    font-family: "Chakra Petch", sans-serif;
+    color: white;
+    background: black;
+}
+
+/* Cabeçalho */
+header {
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(42, 122, 228);
+    border-bottom: 2px solid rgb(42, 122, 228);
+}
+
+/* Seção chamada */
+.chamada {
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+    background: rgb(184, 156, 213);
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+/* Textos principais */
+h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
+
+/* Categorias */
+.categoria {
+    margin-top: 50px;
+    padding: 0 20px;
+}
+
+.categoria h2 {
+    color: rgb(42, 122, 228);
+}
+
+/* Galeria de vídeos */
+.categoria-videos {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.categoria-videos img {
+    height: 200px;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+}
+
+.categoria-videos img:hover {
+    opacity: 1;
+    border: 3px solid green;
+}
